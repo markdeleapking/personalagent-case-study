@@ -2,7 +2,7 @@
 
 **An AI agent with its own computer. It browses, fills in forms, researches, writes and handles email in a sandbox you can watch and take over.**
 
-[Live site](https://personalagent.onelifevibe.com) · Built and run by [Mark DeLeap King](https://github.com/markdeleap-king)
+[Live site](https://personalagent.onelifevibe.com) · Built and run by [Mark King](https://markdeleapking.com)
 
 ![PersonalAgent home page](screenshots/desktop.png)
 
@@ -16,7 +16,7 @@ Chat assistants can tell you how to do something, but they rarely do it. An agen
 - **Live view and handover.** People watch the agent work step by step. When a site asks for a sign-in, a texted code, a password or a captcha, the agent stops and hands the screen to the person. If nobody takes over, it saves its place and parks the task.
 - **Runs on its own clock.** Scheduled tasks in the person's local time, email-triggered tasks, page watches, reminders and a morning brief.
 - **Works where people already are.** Web app, installable PWA, Telegram with action buttons, web push and voice in and out.
-- **Connectors.** MCP connectors (Streamable HTTP) plus one-click access to every OneLifeVibe site through [OneLifeVibe Connect](https://github.com/markdeleap-king/onelifevibe-platform).
+- **Connectors.** MCP connectors (Streamable HTTP) plus one-click access to every OneLifeVibe site through [OneLifeVibe Connect](https://github.com/__GH__/onelifevibe-platform).
 - **Memory and documents.** Nightly memory of people and preferences, long conversation compaction, and a library of documents that print to PDF. Reads PDFs, Word files and spreadsheets.
 
 ## Architecture
@@ -57,4 +57,4 @@ Node.js · Postgres · Docker and Playwright for sandboxed browsers · DeepSeek 
 
 ---
 
-<sub>The product source is private. This repository documents the product and the engineering decisions behind it. © 2026 CloudVerg LLC. All rights reserved.</sub>
+<sub>The product source is private. This repository documents the product and the engineering decisions behind it. © 2026 [CloudVerg](https://cloudverg.com/) LLC. All rights reserved.</sub>
