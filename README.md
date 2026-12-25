@@ -2,7 +2,7 @@
 
 **An AI agent with its own computer. It browses, fills in forms, researches, writes and handles email in a sandbox you can watch and take over.**
 
-[Live site](https://personalagent.onelifevibe.com) · Built and run by [Mark King](https://markdeleapking.com)
+[Live site](https://personalagent.onelifevibe.com) · Built and run by [Mark DeLeap King](https://markdeleapking.com)
 
 ![PersonalAgent home page](screenshots/desktop.png)
 
